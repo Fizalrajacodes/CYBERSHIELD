@@ -1,0 +1,44 @@
+.home {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Card accent colors based on --card-accent */
+.input-card {
+  --card-accent: #f59e0b;
+}
+
+.input-card::before {
+  background: var(--card-accent) !important;
+}
+
+.input-card:hover {
+  border-color: color-mix(in srgb, var(--card-accent) 40%, transparent) !important;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    0 0 40px color-mix(in srgb, var(--card-accent) 15%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Smooth scroll for the whole page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.5);
+}
